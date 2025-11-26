@@ -1,0 +1,35 @@
+.contentainer {
+  width: 95vw;
+  height: 99vh;
+  background-color: blue;
+}
+.contentainer .nav-bar {
+  width: 98%;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-bottom: 2px gray solid;
+}
+.contentainer .nav-bar .cart {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 130px;
+}
+.contentainer .nav-bar .cart .avatar {
+  width: 50px;
+  height: 50px;
+}
+.contentainer .nav-bar .navigation {
+  width: 400px;
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+}
+.contentainer .nav-bar .navigation a {
+  text-decoration: none;
+  color: gray;
+}
+
+/*# sourceMappingURL=app.css.map */
