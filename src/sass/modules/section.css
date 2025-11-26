@@ -1,18 +1,16 @@
 .secoud-section {
   width: 98%;
   height: 530px;
-  background-color: aqua;
   padding-left: 130px;
   display: flex;
   justify-content: space-between;
+  align-items: center;
 }
 .secoud-section .parent-left {
   width: 48%;
   height: 100%;
-  background-color: red;
 }
 .secoud-section .parent-left .top-one {
-  background-color: blue;
   width: 90%;
   height: 70%;
   align-items: center;
@@ -21,11 +19,11 @@
   width: 100%;
   height: 100%;
   border-radius: 15px;
+  padding-top: 5px;
 }
 .secoud-section .parent-left .bottom-one {
   width: 90%;
   height: 30%;
-  background-color: gray;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -37,6 +35,84 @@
 }
 .secoud-section .parent-right {
   width: 48%;
-  height: 100%;
-  background-color: gray;
+  height: 90%;
+}
+.secoud-section .parent-right .top-right {
+  width: 100%;
+  height: 50%;
+}
+.secoud-section .parent-right .top-right h1 {
+  width: 350px;
+}
+.secoud-section .parent-right .top-right p {
+  padding-top: 10px;
+}
+.secoud-section .parent-right .bottom-right {
+  width: 100%;
+  height: 50%;
+}
+.secoud-section .parent-right .bottom-right .discount {
+  display: flex;
+  justify-content: space-between;
+  width: 200px;
+}
+.secoud-section .parent-right .bottom-right .discount h5 {
+  height: -moz-fit-content;
+  height: fit-content;
+  background-color: black;
+  color: white;
+}
+.secoud-section .parent-right .bottom-right .add-cart {
+  width: 400px;
+  display: flex;
+  justify-content: space-around;
+}
+.secoud-section .parent-right .bottom-right .add-cart input {
+  width: 100px;
+}
+.secoud-section .parent-right .bottom-right .add-cart button {
+  width: 200px;
+  border: none;
+  border-radius: 5px;
+  background-color: orange;
+}
+.secoud-section .parent-right .bottom-right .add-cart button a {
+  text-decoration: none;
+  color: black;
+}
+.secoud-section .carousel {
+  display: none !important;
+}
+
+.secoud-section {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  height: 100vh;
+}
+.secoud-section .carousel {
+  display: block !important;
+  width: 100%;
+  height: 10%;
+  padding-top: 20px;
+}
+.secoud-section .carousel .carousel-item img {
+  width: 100%;
+  height: 50%;
+}
+.secoud-section .parent-left {
+  display: none;
+}
+.secoud-section .parent-right {
+  height: 50%;
+  width: 100%;
+  padding-left: 10px;
+}
+.secoud-section .parent-right .add-cart {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }/*# sourceMappingURL=section.css.map */

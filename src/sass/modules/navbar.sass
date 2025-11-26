@@ -1,7 +1,6 @@
 .contentainer
     width: 95vw
     height: 99vh
-    background-color: blue
     .nav-bar
         width: 98%
         height: 130px
@@ -9,6 +8,8 @@
         align-items: center
         justify-content: space-around
         border-bottom: 2px gray solid
+        .open
+            display: none
         .cart
             display: flex
             justify-content: space-between
@@ -25,4 +26,18 @@
                 a
                     text-decoration: none
                     color: gray
-                
+@media ( max-width: 425px )
+    .nav-bar
+        position: relative 
+        .navigation
+            background-color: red
+            height: 400px
+            position: absolute
+            top: 150px
+            left: -500px
+        .open
+            display: block  
+            width: 200px
+            background-color: aqua
+        .cart
+            width: 100px !important

@@ -1,7 +1,6 @@
 .contentainer {
   width: 95vw;
   height: 99vh;
-  background-color: blue;
 }
 .contentainer .nav-bar {
   width: 98%;
@@ -10,6 +9,9 @@
   align-items: center;
   justify-content: space-around;
   border-bottom: 2px gray solid;
+}
+.contentainer .nav-bar .open {
+  display: none;
 }
 .contentainer .nav-bar .cart {
   display: flex;
@@ -30,4 +32,25 @@
 .contentainer .nav-bar .navigation a {
   text-decoration: none;
   color: gray;
+}
+
+@media (max-width: 425px) {
+  .nav-bar {
+    position: relative;
+  }
+  .nav-bar .navigation {
+    background-color: red;
+    height: 400px;
+    position: absolute;
+    top: 150px;
+    left: -500px;
+  }
+  .nav-bar .open {
+    display: block;
+    width: 200px;
+    background-color: aqua;
+  }
+  .nav-bar .cart {
+    width: 100px !important;
+  }
 }/*# sourceMappingURL=navbar.css.map */
